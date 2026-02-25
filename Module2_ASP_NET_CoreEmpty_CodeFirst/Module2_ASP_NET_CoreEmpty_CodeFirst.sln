@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Module2_ASP_NET_CoreEmpty_CodeFirst", "Module2_ASP_NET_CoreEmpty_CodeFirst\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj", "{2B8C99C2-CF2E-4685-973E-0454D8474F4B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2B8C99C2-CF2E-4685-973E-0454D8474F4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B8C99C2-CF2E-4685-973E-0454D8474F4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B8C99C2-CF2E-4685-973E-0454D8474F4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B8C99C2-CF2E-4685-973E-0454D8474F4B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4663A95A-6C86-4632-AF55-10AEE91FA5B3}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,27 @@
+﻿@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+@using Module2_ASP_NET_CoreEmpty_CodeFirst.Models
+@model List<Category>
+
+<h1>@ViewData["Data2"]</h1>
+<div>@TempData["Data3"]</div>
+<div>@ViewBag.Data1.Name</div>
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th colspan="2">Actions</th>
+    </tr>
+    @foreach(var c in Model)
+    {
+        <tr>
+            <td>@c.Id</td>
+            <td>@c.Name</td>
+            <td>
+                <a asp-controller="Category" asp-action="Edit" asp-route-id="@c.Id">Edit</a>
+            </td>
+            <td>
+                <a asp-controller="Category" asp-action="Delete" asp-route-id="@c.Id">Delete</a>
+            </td>
+        </tr>
+    }
+</table>

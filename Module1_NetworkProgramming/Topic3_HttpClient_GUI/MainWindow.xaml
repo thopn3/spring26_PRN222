@@ -1,0 +1,53 @@
+﻿<Window x:Class="Topic3_HttpClient_GUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Topic3_HttpClient_GUI"
+        mc:Ignorable="d"
+        Title="MainWindow"
+        WindowStartupLocation="CenterScreen" 
+        Width="450" Height="350">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <!-- Nhập URL -->
+        <StackPanel>
+            <Label Content="URL"/>
+            <TextBox Name="txtURL" Text="http://www.contoso.com" Height="25"/>
+            <Label Content="HTML / JSON Result"/>
+        </StackPanel>
+
+        <!-- TextBox hiển thị HTML -->
+        <TextBox Grid.Row="1" Name="txtContent" TextWrapping="Wrap"
+             HorizontalScrollBarVisibility="Auto"
+             AcceptsReturn="True"
+             VerticalScrollBarVisibility="Visible" Margin="-278,164,278,-134" Grid.RowSpan="2" />
+
+        <!-- DataGrid hiển thị JSON -->
+        <DataGrid Grid.Row="1" Name="dgJson" AutoGenerateColumns="False" Visibility="Collapsed">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="Auto"/>
+                <DataGridTextColumn Header="Title" Binding="{Binding Title}" Width="*"/>
+                <DataGridTextColumn Header="Description" Binding="{Binding Description}" Width="2*"/>
+                <DataGridTextColumn Header="Category" Binding="{Binding Category}" Width="Auto"/>
+                <DataGridTextColumn Header="Price" Binding="{Binding Price}" Width="Auto"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+
+        <!-- Nút bấm -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button x:Name="btnGetData" Margin="25,5" Width="80"
+                Content="Get Data" Click="btnGetData_Click" />
+            <Button x:Name="btnClear" Margin="25,5" Width="80"
+                Content="Clear" Click="btnClear_Click"/>
+            <Button x:Name="btnClose" Margin="25,5" Width="80"
+                Content="Close" Click="btnClose_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,188 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|d:\\code demo\\spring2025\\prn222\\module2_asp_net_coreempty_codefirst\\module2_asp_net_coreempty_codefirst\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|solutionrelative:module2_asp_net_coreempty_codefirst\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|d:\\code demo\\spring2025\\prn222\\module2_asp_net_coreempty_codefirst\\module2_asp_net_coreempty_codefirst\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|solutionrelative:module2_asp_net_coreempty_codefirst\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|d:\\code demo\\spring2025\\prn222\\module2_asp_net_coreempty_codefirst\\module2_asp_net_coreempty_codefirst\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|solutionrelative:module2_asp_net_coreempty_codefirst\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|d:\\code demo\\spring2025\\prn222\\module2_asp_net_coreempty_codefirst\\module2_asp_net_coreempty_codefirst\\views\\user\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|solutionrelative:module2_asp_net_coreempty_codefirst\\views\\user\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|d:\\code demo\\spring2025\\prn222\\module2_asp_net_coreempty_codefirst\\module2_asp_net_coreempty_codefirst\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|solutionrelative:module2_asp_net_coreempty_codefirst\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|d:\\code demo\\spring2025\\prn222\\module2_asp_net_coreempty_codefirst\\module2_asp_net_coreempty_codefirst\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|solutionrelative:module2_asp_net_coreempty_codefirst\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|d:\\code demo\\spring2025\\prn222\\module2_asp_net_coreempty_codefirst\\module2_asp_net_coreempty_codefirst\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|solutionrelative:module2_asp_net_coreempty_codefirst\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|d:\\code demo\\spring2025\\prn222\\module2_asp_net_coreempty_codefirst\\module2_asp_net_coreempty_codefirst\\models\\prn222dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|solutionrelative:module2_asp_net_coreempty_codefirst\\models\\prn222dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|d:\\code demo\\spring2025\\prn222\\module2_asp_net_coreempty_codefirst\\module2_asp_net_coreempty_codefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|solutionrelative:module2_asp_net_coreempty_codefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|d:\\code demo\\spring2025\\prn222\\module2_asp_net_coreempty_codefirst\\module2_asp_net_coreempty_codefirst\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2B8C99C2-CF2E-4685-973E-0454D8474F4B}|Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst.csproj|solutionrelative:module2_asp_net_coreempty_codefirst\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Views\\User\\Register.cshtml",
+              "RelativeDocumentMoniker": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Views\\User\\Register.cshtml",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Views\\User\\Register.cshtml",
+              "RelativeToolTip": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Views\\User\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-25T06:11:03.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T06:10:45.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Models\\Product.cs",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Models\\Product.cs",
+              "RelativeToolTip": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Models\\Product.cs",
+              "ViewState": "AgIAAAcAAACALzMzMzMLwBcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T06:05:21.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Views\\Category\\Index.cshtml",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAMzMzMzMLwAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-04T07:39:31.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAMAAACAZGZmZmYkwBAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:35:59.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Program.cs",
+              "RelativeDocumentMoniker": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Program.cs",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Program.cs",
+              "RelativeToolTip": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:25:06.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\appsettings.json",
+              "RelativeDocumentMoniker": "Module2_ASP_NET_CoreEmpty_CodeFirst\\appsettings.json",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\appsettings.json",
+              "RelativeToolTip": "Module2_ASP_NET_CoreEmpty_CodeFirst\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T07:19:13.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PRN222DBContext.cs",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Models\\PRN222DBContext.cs",
+              "RelativeDocumentMoniker": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Models\\PRN222DBContext.cs",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Models\\PRN222DBContext.cs",
+              "RelativeToolTip": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Models\\PRN222DBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:08:57.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Models\\User.cs",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Models\\User.cs",
+              "RelativeToolTip": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:02:20.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Models\\Category.cs",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Module2_ASP_NET_CoreEmpty_CodeFirst\\Models\\Category.cs",
+              "RelativeToolTip": "Module2_ASP_NET_CoreEmpty_CodeFirst\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:55:12.384Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Topic4_ServerChatApp/1.0.0": {
+        "runtime": {
+          "Topic4_ServerChatApp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Topic4_ServerChatApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

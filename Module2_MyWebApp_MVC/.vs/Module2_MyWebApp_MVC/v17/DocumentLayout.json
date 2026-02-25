@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code demo\\Spring2025\\PRN222\\Module2_MyWebApp_MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D418CA20-CBEA-4F70-A435-94DF56D2FDE0}|Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC.csproj|d:\\code demo\\spring2025\\prn222\\module2_mywebapp_mvc\\module2_mywebapp_mvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D418CA20-CBEA-4F70-A435-94DF56D2FDE0}|Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC.csproj|solutionrelative:module2_mywebapp_mvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D418CA20-CBEA-4F70-A435-94DF56D2FDE0}|Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC.csproj|d:\\code demo\\spring2025\\prn222\\module2_mywebapp_mvc\\module2_mywebapp_mvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D418CA20-CBEA-4F70-A435-94DF56D2FDE0}|Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC.csproj|solutionrelative:module2_mywebapp_mvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D418CA20-CBEA-4F70-A435-94DF56D2FDE0}|Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC.csproj|d:\\code demo\\spring2025\\prn222\\module2_mywebapp_mvc\\module2_mywebapp_mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D418CA20-CBEA-4F70-A435-94DF56D2FDE0}|Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC.csproj|solutionrelative:module2_mywebapp_mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D418CA20-CBEA-4F70-A435-94DF56D2FDE0}|Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC.csproj|d:\\code demo\\spring2025\\prn222\\module2_mywebapp_mvc\\module2_mywebapp_mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D418CA20-CBEA-4F70-A435-94DF56D2FDE0}|Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC.csproj|solutionrelative:module2_mywebapp_mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D418CA20-CBEA-4F70-A435-94DF56D2FDE0}|Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC.csproj|d:\\code demo\\spring2025\\prn222\\module2_mywebapp_mvc\\module2_mywebapp_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D418CA20-CBEA-4F70-A435-94DF56D2FDE0}|Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC.csproj|solutionrelative:module2_mywebapp_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D418CA20-CBEA-4F70-A435-94DF56D2FDE0}|Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC.csproj|d:\\code demo\\spring2025\\prn222\\module2_mywebapp_mvc\\module2_mywebapp_mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D418CA20-CBEA-4F70-A435-94DF56D2FDE0}|Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC.csproj|solutionrelative:module2_mywebapp_mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D418CA20-CBEA-4F70-A435-94DF56D2FDE0}|Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC.csproj|d:\\code demo\\spring2025\\prn222\\module2_mywebapp_mvc\\module2_mywebapp_mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D418CA20-CBEA-4F70-A435-94DF56D2FDE0}|Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC.csproj|solutionrelative:module2_mywebapp_mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC\\appsettings.json",
+              "RelativeDocumentMoniker": "Module2_MyWebApp_MVC\\appsettings.json",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC\\appsettings.json",
+              "RelativeToolTip": "Module2_MyWebApp_MVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-28T06:28:40.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Module2_MyWebApp_MVC\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Module2_MyWebApp_MVC\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T06:26:36.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Module2_MyWebApp_MVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Module2_MyWebApp_MVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T06:24:17.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Module2_MyWebApp_MVC\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Module2_MyWebApp_MVC\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T06:23:44.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Module2_MyWebApp_MVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Module2_MyWebApp_MVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T06:22:21.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Module2_MyWebApp_MVC\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Module2_MyWebApp_MVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowBEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T06:20:41.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC\\Program.cs",
+              "RelativeDocumentMoniker": "Module2_MyWebApp_MVC\\Program.cs",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module2_MyWebApp_MVC\\Module2_MyWebApp_MVC\\Program.cs",
+              "RelativeToolTip": "Module2_MyWebApp_MVC\\Program.cs",
+              "ViewState": "AgIAAAUAAACAMDMzMzMbwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T06:17:48.965Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

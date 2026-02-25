@@ -1,0 +1,22 @@
+﻿@using Module2_ASP_NET_CoreEmpty_CodeFirst.Models
+@model List<User>
+
+<h1>List of users</h1>
+
+<table border="1" cellpadding="5">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var u in Model)
+        {
+            <tr>
+                <td>@u.Id</td>
+                <td>@u.Name</td>
+            </tr>
+        }
+    </tbody>
+</table>

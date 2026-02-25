@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Topic1_BaseClasses_NetworkProgramming/1.0.0": {
+        "runtime": {
+          "Topic1_BaseClasses_NetworkProgramming.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Topic1_BaseClasses_NetworkProgramming/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

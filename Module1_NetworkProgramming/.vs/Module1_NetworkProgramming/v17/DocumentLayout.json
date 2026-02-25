@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code demo\\Spring2025\\PRN222\\Module1_NetworkProgramming\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3B1DB09-9AB6-4CBE-A3E5-A808E663C657}|Topic4_ServerChatApp\\Topic4_ServerChatApp.csproj|d:\\code demo\\spring2025\\prn222\\module1_networkprogramming\\topic4_serverchatapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3B1DB09-9AB6-4CBE-A3E5-A808E663C657}|Topic4_ServerChatApp\\Topic4_ServerChatApp.csproj|solutionrelative:topic4_serverchatapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2368E645-4DEE-4BD1-B8F0-5357F40EF84A}|Topic4_ClientChatApp\\Topic4_ClientChatApp.csproj|d:\\code demo\\spring2025\\prn222\\module1_networkprogramming\\topic4_clientchatapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2368E645-4DEE-4BD1-B8F0-5357F40EF84A}|Topic4_ClientChatApp\\Topic4_ClientChatApp.csproj|solutionrelative:topic4_clientchatapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module1_NetworkProgramming\\Topic4_ClientChatApp\\Program.cs",
+              "RelativeDocumentMoniker": "Topic4_ClientChatApp\\Program.cs",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module1_NetworkProgramming\\Topic4_ClientChatApp\\Program.cs",
+              "RelativeToolTip": "Topic4_ClientChatApp\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAi5mZmZkdwCwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T09:17:17.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Code demo\\Spring2025\\PRN222\\Module1_NetworkProgramming\\Topic4_ServerChatApp\\Program.cs",
+              "RelativeDocumentMoniker": "Topic4_ServerChatApp\\Program.cs",
+              "ToolTip": "D:\\Code demo\\Spring2025\\PRN222\\Module1_NetworkProgramming\\Topic4_ServerChatApp\\Program.cs",
+              "RelativeToolTip": "Topic4_ServerChatApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T09:11:32.793Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

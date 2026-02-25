@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Topic4_ClientChat1_Desktop\\Topic4_ClientChat1_Desktop.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Topic4_ClientChat2_Desktop\\Topic4_ClientChat2_Desktop.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Topic4_ServerChatApp\\Topic4_ServerChatApp.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
